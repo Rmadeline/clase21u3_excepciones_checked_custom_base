@@ -7,7 +7,7 @@ public class ServicioMatricula {
 
     // TODO 3: Propagar CupoAgotadoException con throws delegando en registro.inscribir(...).
     // Retornar "Servicio OK -> " + registro.inscribir(estudiante, curso, cuposDisponibles).
-    public String procesarInscripcion(String estudiante, String curso, int cuposDisponibles) throws CupoAgotadoException {
-        return "PENDIENTE_SERVICIO";
-    }
+   public String procesarInscripcion(String estudiante, String curso, int cuposDisponibles) throws CupoAgotadoException {
+    return "Servicio OK -> " + registro.inscribir(estudiante, curso, cuposDisponibles);
+}
 }
